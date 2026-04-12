@@ -1,28 +1,25 @@
 <table>
 <tr>
-<td width="60%">
+<td width="35%">
 
 
 ![horadopao-1-grayscale](https://github.com/user-attachments/assets/117b1631-83d6-4520-b088-d8647db480e0)
 
 </td>
 
-<td width="40%">
+<td width="65%">
 
 # Ian Gurgel
 
-Software Engineering student with a full-stack background, currently focusing on backend development and API design.
+Software Engineering student with a full-stack background, currently focusing on backend development and API design with Java Spring.
 
 ### Stack
 
-TypeScript | JavaScript | Java | Go | C++ | Spring | Node | React | PostgreSQL | MongoDB
-
-### Stats
-![](https://nirzak-streak-stats.vercel.app/?user=2Rovian&theme=dark&hide_border=false)<br/>
+TypeScript | JavaScript | Java | Go | Spring | Node | React | PostgreSQL | MongoDB
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/iangurgel/) | Discord: **rovian.**
+[LinkedIn](https://www.linkedin.com/in/iangurgel/)
 
 
 </td>
