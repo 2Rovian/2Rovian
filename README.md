@@ -1,13 +1,13 @@
 <table>
 <tr>
-<td width="35%">
+<td width="40%">
 
 
 ![horadopao-1-grayscale](https://github.com/user-attachments/assets/117b1631-83d6-4520-b088-d8647db480e0)
 
 </td>
 
-<td width="65%">
+<td width="60%">
 
 # Ian Gurgel
 
